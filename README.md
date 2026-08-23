@@ -268,6 +268,7 @@ This project is supposed to be simple to use. People can download each individua
     * [`gh-pages.yml`](.github/workflows/gh-pages.yml) - This will automatically publish online the new HTML page after any changes to the master branch.
     * [`test.yml`](.github/workflows/test.yml) - Runs tests on the [`gpl_to_html.py`](gpl_to_html.py) code, testing if the code behaves properly. It does NOT test the palettes.
 * Miscellaneous scripts - Scripts with a descriptive name for their purpose. If you only want to consume the palettes, these scripts can be ignored. If you are a developer wanting to contribute to the repository, these scripts can be useful. Some may need to be adapted to your environment.
+    * See [`SCRIPTS.md`](SCRIPTS.md) for a description and usage instructions for each one.
 
 The [online page][preview] is generated from [`./make_index_html.sh`](make_index_html.sh) and pushed to the [`gh-pages` branch](https://github.com/denilsonsa/gimp-palettes/tree/gh-pages). That page is designed to be static and fully functional even without JavaScript. Of course, having JavaScript will enable additional features (e.g. mouse-over information and filtering the palette list). That page is also designed to be usable on any viewport dimensions. Unfortunately, it looks quite ugly (sorry about that).
 
