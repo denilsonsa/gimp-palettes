@@ -1,6 +1,7 @@
 GIMP Palette
 Name: Tailwind CSS v4
 Columns: 11
+# https://tailwindcss.com/docs/colors
 # 26 families: 17 chromatic colors + 9 grays, 11 shades each from 50–950, plus black/white; 288 colors total
 # https://github.com/tailwindlabs/tailwindcss/blob/main/packages/tailwindcss/src/compat/colors.ts
 # The default color palette bundled with Tailwind CSS v4.
