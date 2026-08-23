@@ -1,108 +1,10 @@
 GIMP Palette
 Name: Tailwind CSS v4
 Columns: 11
+# 26 families: 17 chromatic colors + 9 grays, 11 shades each from 50–950, plus black/white; 288 colors total
 # https://github.com/tailwindlabs/tailwindcss/blob/main/packages/tailwindcss/src/compat/colors.ts
 # The default color palette bundled with Tailwind CSS v4.
 # Colors are defined in OKLCH in the source and were converted to sRGB.
-248 250 252	slate-50
-241 245 249	slate-100
-226 232 240	slate-200
-202 213 226	slate-300
-144 161 185	slate-400
- 98 116 142	slate-500
- 69  85 108	slate-600
- 49  65  88	slate-700
- 29  41  61	slate-800
- 15  23  43	slate-900
-  2   6  24	slate-950
-249 250 251	gray-50
-243 244 246	gray-100
-229 231 235	gray-200
-209 213 220	gray-300
-153 161 175	gray-400
-106 114 130	gray-500
- 74  85 101	gray-600
- 54  65  83	gray-700
- 30  41  57	gray-800
- 16  24  40	gray-900
-  3   7  18	gray-950
-250 250 250	zinc-50
-244 244 245	zinc-100
-228 228 231	zinc-200
-212 212 216	zinc-300
-159 159 169	zinc-400
-113 113 123	zinc-500
- 82  82  92	zinc-600
- 63  63  70	zinc-700
- 39  39  42	zinc-800
- 24  24  27	zinc-900
-  9   9  11	zinc-950
-250 250 250	neutral-50
-245 245 245	neutral-100
-229 229 229	neutral-200
-212 212 212	neutral-300
-161 161 161	neutral-400
-115 115 115	neutral-500
- 82  82  82	neutral-600
- 64  64  64	neutral-700
- 38  38  38	neutral-800
- 23  23  23	neutral-900
- 10  10  10	neutral-950
-250 250 249	stone-50
-245 245 244	stone-100
-231 229 228	stone-200
-214 211 209	stone-300
-166 160 155	stone-400
-121 113 107	stone-500
- 87  83  77	stone-600
- 68  64  59	stone-700
- 41  37  36	stone-800
- 28  25  23	stone-900
- 12  10   9	stone-950
-250 250 250	mauve-50
-243 241 243	mauve-100
-231 228 231	mauve-200
-215 208 215	mauve-300
-168 158 169	mauve-400
-121 105 123	mauve-500
- 89  76  91	mauve-600
- 70  57  71	mauve-700
- 42  33  44	mauve-800
- 29  22  30	mauve-900
- 12   9  12	mauve-950
-251 251 249	olive-50
-244 244 240	olive-100
-232 232 227	olive-200
-216 216 208	olive-300
-171 171 156	olive-400
-124 124 103	olive-500
- 91  91  75	olive-600
- 71  71  57	olive-700
- 43  43  34	olive-800
- 29  29  22	olive-900
- 12  12   9	olive-950
-249 251 251	mist-50
-241 243 243	mist-100
-227 231 232	mist-200
-208 214 216	mist-300
-156 168 171	mist-400
-103 120 124	mist-500
- 75  88  91	mist-600
- 57  68  71	mist-700
- 34  41  43	mist-800
- 22  27  29	mist-900
-  9  11  12	mist-950
-251 250 249	taupe-50
-243 241 241	taupe-100
-232 228 227	taupe-200
-216 210 208	taupe-300
-171 160 156	taupe-400
-124 109 103	taupe-500
- 91  79  75	taupe-600
- 71  60  57	taupe-700
- 43  36  34	taupe-800
- 29  24  22	taupe-900
- 12  10   9	taupe-950
 254 242 242	red-50
 255 226 226	red-100
 255 201 201	red-200
@@ -290,5 +192,104 @@ Columns: 11
 165   0  54	rose-800
 139   8  54	rose-900
  77   2  24	rose-950
-  0   0   0	black
+250 250 250	mauve-50
+243 241 243	mauve-100
+231 228 231	mauve-200
+215 208 215	mauve-300
+168 158 169	mauve-400
+121 105 123	mauve-500
+ 89  76  91	mauve-600
+ 70  57  71	mauve-700
+ 42  33  44	mauve-800
+ 29  22  30	mauve-900
+ 12   9  12	mauve-950
+251 251 249	olive-50
+244 244 240	olive-100
+232 232 227	olive-200
+216 216 208	olive-300
+171 171 156	olive-400
+124 124 103	olive-500
+ 91  91  75	olive-600
+ 71  71  57	olive-700
+ 43  43  34	olive-800
+ 29  29  22	olive-900
+ 12  12   9	olive-950
+249 251 251	mist-50
+241 243 243	mist-100
+227 231 232	mist-200
+208 214 216	mist-300
+156 168 171	mist-400
+103 120 124	mist-500
+ 75  88  91	mist-600
+ 57  68  71	mist-700
+ 34  41  43	mist-800
+ 22  27  29	mist-900
+  9  11  12	mist-950
+251 250 249	taupe-50
+243 241 241	taupe-100
+232 228 227	taupe-200
+216 210 208	taupe-300
+171 160 156	taupe-400
+124 109 103	taupe-500
+ 91  79  75	taupe-600
+ 71  60  57	taupe-700
+ 43  36  34	taupe-800
+ 29  24  22	taupe-900
+ 12  10   9	taupe-950
+250 250 250	zinc-50
+244 244 245	zinc-100
+228 228 231	zinc-200
+212 212 216	zinc-300
+159 159 169	zinc-400
+113 113 123	zinc-500
+ 82  82  92	zinc-600
+ 63  63  70	zinc-700
+ 39  39  42	zinc-800
+ 24  24  27	zinc-900
+  9   9  11	zinc-950
+250 250 250	neutral-50
+245 245 245	neutral-100
+229 229 229	neutral-200
+212 212 212	neutral-300
+161 161 161	neutral-400
+115 115 115	neutral-500
+ 82  82  82	neutral-600
+ 64  64  64	neutral-700
+ 38  38  38	neutral-800
+ 23  23  23	neutral-900
+ 10  10  10	neutral-950
+250 250 249	stone-50
+245 245 244	stone-100
+231 229 228	stone-200
+214 211 209	stone-300
+166 160 155	stone-400
+121 113 107	stone-500
+ 87  83  77	stone-600
+ 68  64  59	stone-700
+ 41  37  36	stone-800
+ 28  25  23	stone-900
+ 12  10   9	stone-950
+248 250 252	slate-50
+241 245 249	slate-100
+226 232 240	slate-200
+202 213 226	slate-300
+144 161 185	slate-400
+ 98 116 142	slate-500
+ 69  85 108	slate-600
+ 49  65  88	slate-700
+ 29  41  61	slate-800
+ 15  23  43	slate-900
+  2   6  24	slate-950
+249 250 251	gray-50
+243 244 246	gray-100
+229 231 235	gray-200
+209 213 220	gray-300
+153 161 175	gray-400
+106 114 130	gray-500
+ 74  85 101	gray-600
+ 54  65  83	gray-700
+ 30  41  57	gray-800
+ 16  24  40	gray-900
+  3   7  18	gray-950
 255 255 255	white
+  0   0   0	black
