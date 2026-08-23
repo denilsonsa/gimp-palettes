@@ -181,6 +181,10 @@ Sources for palettes in this collection:
     * 12 equally-distributed hues, with additional lighter and darker variants, plus 5 shades of gray.
     * <https://svg-edit.googlecode.com/svn/trunk/editor/svg-editor.html>
     * <https://svg-edit.googlecode.com>
+* Tailwind CSS
+    * The default color palette bundled with Tailwind CSS v4, converted from the OKLCH values defined in the source.
+    * <https://tailwindcss.com/docs/colors>
+    * <https://github.com/tailwindlabs/tailwindcss/blob/main/packages/tailwindcss/src/compat/colors.ts>
 * Trello
     * <https://trello.com/>
 * U.S. Web Design System (USWDS)

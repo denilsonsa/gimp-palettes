@@ -1,0 +1,294 @@
+GIMP Palette
+Name: Tailwind CSS v4
+Columns: 11
+# https://github.com/tailwindlabs/tailwindcss/blob/main/packages/tailwindcss/src/compat/colors.ts
+# The default color palette bundled with Tailwind CSS v4.
+# Colors are defined in OKLCH in the source and were converted to sRGB.
+248 250 252	slate-50
+241 245 249	slate-100
+226 232 240	slate-200
+202 213 226	slate-300
+144 161 185	slate-400
+ 98 116 142	slate-500
+ 69  85 108	slate-600
+ 49  65  88	slate-700
+ 29  41  61	slate-800
+ 15  23  43	slate-900
+  2   6  24	slate-950
+249 250 251	gray-50
+243 244 246	gray-100
+229 231 235	gray-200
+209 213 220	gray-300
+153 161 175	gray-400
+106 114 130	gray-500
+ 74  85 101	gray-600
+ 54  65  83	gray-700
+ 30  41  57	gray-800
+ 16  24  40	gray-900
+  3   7  18	gray-950
+250 250 250	zinc-50
+244 244 245	zinc-100
+228 228 231	zinc-200
+212 212 216	zinc-300
+159 159 169	zinc-400
+113 113 123	zinc-500
+ 82  82  92	zinc-600
+ 63  63  70	zinc-700
+ 39  39  42	zinc-800
+ 24  24  27	zinc-900
+  9   9  11	zinc-950
+250 250 250	neutral-50
+245 245 245	neutral-100
+229 229 229	neutral-200
+212 212 212	neutral-300
+161 161 161	neutral-400
+115 115 115	neutral-500
+ 82  82  82	neutral-600
+ 64  64  64	neutral-700
+ 38  38  38	neutral-800
+ 23  23  23	neutral-900
+ 10  10  10	neutral-950
+250 250 249	stone-50
+245 245 244	stone-100
+231 229 228	stone-200
+214 211 209	stone-300
+166 160 155	stone-400
+121 113 107	stone-500
+ 87  83  77	stone-600
+ 68  64  59	stone-700
+ 41  37  36	stone-800
+ 28  25  23	stone-900
+ 12  10   9	stone-950
+250 250 250	mauve-50
+243 241 243	mauve-100
+231 228 231	mauve-200
+215 208 215	mauve-300
+168 158 169	mauve-400
+121 105 123	mauve-500
+ 89  76  91	mauve-600
+ 70  57  71	mauve-700
+ 42  33  44	mauve-800
+ 29  22  30	mauve-900
+ 12   9  12	mauve-950
+251 251 249	olive-50
+244 244 240	olive-100
+232 232 227	olive-200
+216 216 208	olive-300
+171 171 156	olive-400
+124 124 103	olive-500
+ 91  91  75	olive-600
+ 71  71  57	olive-700
+ 43  43  34	olive-800
+ 29  29  22	olive-900
+ 12  12   9	olive-950
+249 251 251	mist-50
+241 243 243	mist-100
+227 231 232	mist-200
+208 214 216	mist-300
+156 168 171	mist-400
+103 120 124	mist-500
+ 75  88  91	mist-600
+ 57  68  71	mist-700
+ 34  41  43	mist-800
+ 22  27  29	mist-900
+  9  11  12	mist-950
+251 250 249	taupe-50
+243 241 241	taupe-100
+232 228 227	taupe-200
+216 210 208	taupe-300
+171 160 156	taupe-400
+124 109 103	taupe-500
+ 91  79  75	taupe-600
+ 71  60  57	taupe-700
+ 43  36  34	taupe-800
+ 29  24  22	taupe-900
+ 12  10   9	taupe-950
+254 242 242	red-50
+255 226 226	red-100
+255 201 201	red-200
+255 162 162	red-300
+255 100 103	red-400
+251  44  54	red-500
+231   0  11	red-600
+193   0   7	red-700
+159   7  18	red-800
+130  24  26	red-900
+ 70   8   9	red-950
+255 247 237	orange-50
+255 237 212	orange-100
+255 214 167	orange-200
+255 184 106	orange-300
+255 137   4	orange-400
+255 105   0	orange-500
+245  73   0	orange-600
+202  53   0	orange-700
+159  45   0	orange-800
+126  42  12	orange-900
+ 68  19   6	orange-950
+255 251 235	amber-50
+254 243 198	amber-100
+254 230 133	amber-200
+255 210  48	amber-300
+255 185   0	amber-400
+254 154   0	amber-500
+225 113   0	amber-600
+187  77   0	amber-700
+151  60   0	amber-800
+123  51   6	amber-900
+ 70  25   1	amber-950
+254 252 232	yellow-50
+254 249 194	yellow-100
+255 240 133	yellow-200
+255 223  32	yellow-300
+253 199   0	yellow-400
+240 177   0	yellow-500
+208 135   0	yellow-600
+166  95   0	yellow-700
+137  75   0	yellow-800
+115  62  10	yellow-900
+ 67  32   4	yellow-950
+247 254 231	lime-50
+236 252 202	lime-100
+216 249 153	lime-200
+187 244  81	lime-300
+154 230   0	lime-400
+124 207   0	lime-500
+ 94 165   0	lime-600
+ 73 125   0	lime-700
+ 60  99   0	lime-800
+ 53  83  14	lime-900
+ 25  46   3	lime-950
+240 253 244	green-50
+220 252 231	green-100
+185 248 207	green-200
+123 241 168	green-300
+  5 223 114	green-400
+  0 201  80	green-500
+  0 166  62	green-600
+  0 130  54	green-700
+  1 102  48	green-800
+ 13  84  43	green-900
+  3  46  21	green-950
+236 253 245	emerald-50
+208 250 229	emerald-100
+164 244 207	emerald-200
+ 94 233 181	emerald-300
+  0 212 146	emerald-400
+  0 188 125	emerald-500
+  0 153 102	emerald-600
+  0 122  85	emerald-700
+  0  96  69	emerald-800
+  0  79  59	emerald-900
+  0  44  34	emerald-950
+240 253 250	teal-50
+203 251 241	teal-100
+150 247 228	teal-200
+ 70 236 213	teal-300
+  0 213 190	teal-400
+  0 187 167	teal-500
+  0 150 137	teal-600
+  0 120 111	teal-700
+  0  95  90	teal-800
+ 11  79  74	teal-900
+  2  47  46	teal-950
+236 254 255	cyan-50
+206 250 254	cyan-100
+162 244 253	cyan-200
+ 83 234 253	cyan-300
+  0 211 242	cyan-400
+  0 184 219	cyan-500
+  0 146 184	cyan-600
+  0 117 149	cyan-700
+  0  95 120	cyan-800
+ 16  78 100	cyan-900
+  5  51  69	cyan-950
+240 249 255	sky-50
+223 242 254	sky-100
+184 230 254	sky-200
+116 212 255	sky-300
+  0 188 255	sky-400
+  0 166 244	sky-500
+  0 132 209	sky-600
+  0 105 168	sky-700
+  0  89 138	sky-800
+  2  74 112	sky-900
+  5  47  74	sky-950
+239 246 255	blue-50
+219 234 254	blue-100
+190 219 255	blue-200
+142 197 255	blue-300
+ 81 162 255	blue-400
+ 43 127 255	blue-500
+ 21  93 252	blue-600
+ 20  71 230	blue-700
+ 25  60 184	blue-800
+ 28  57 142	blue-900
+ 22  36  86	blue-950
+238 242 255	indigo-50
+224 231 255	indigo-100
+198 210 255	indigo-200
+163 179 255	indigo-300
+124 134 255	indigo-400
+ 97  95 255	indigo-500
+ 79  57 246	indigo-600
+ 67  45 215	indigo-700
+ 55  42 172	indigo-800
+ 49  44 133	indigo-900
+ 30  26  77	indigo-950
+245 243 255	violet-50
+237 233 254	violet-100
+221 214 255	violet-200
+196 180 255	violet-300
+166 132 255	violet-400
+142  81 255	violet-500
+127  34 254	violet-600
+112   8 231	violet-700
+ 93  14 192	violet-800
+ 77  23 154	violet-900
+ 47  13 104	violet-950
+250 245 255	purple-50
+243 232 255	purple-100
+233 212 255	purple-200
+218 178 255	purple-300
+194 122 255	purple-400
+173  70 255	purple-500
+152  16 250	purple-600
+130   0 219	purple-700
+110  17 176	purple-800
+ 89  22 139	purple-900
+ 60   3 102	purple-950
+253 244 255	fuchsia-50
+250 232 255	fuchsia-100
+246 207 255	fuchsia-200
+244 168 255	fuchsia-300
+237 106 255	fuchsia-400
+225  42 251	fuchsia-500
+200   0 222	fuchsia-600
+168   0 183	fuchsia-700
+138   1 148	fuchsia-800
+114  19 120	fuchsia-900
+ 75   0  79	fuchsia-950
+253 242 248	pink-50
+252 231 243	pink-100
+252 206 232	pink-200
+253 165 213	pink-300
+251 100 182	pink-400
+246  51 154	pink-500
+230   0 118	pink-600
+198   0  92	pink-700
+163   0  76	pink-800
+134  16  67	pink-900
+ 81   4  36	pink-950
+255 241 242	rose-50
+255 228 230	rose-100
+255 204 211	rose-200
+255 161 173	rose-300
+255  99 126	rose-400
+255  32  86	rose-500
+236   0  63	rose-600
+199   0  54	rose-700
+165   0  54	rose-800
+139   8  54	rose-900
+ 77   2  24	rose-950
+  0   0   0	black
+255 255 255	white
